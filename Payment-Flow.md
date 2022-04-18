@@ -26,7 +26,7 @@ A UML sequence diagram is probably better but ¯\\\_(ツ)\_/¯
 
 ## Bank Transfer
 
-1. User sets number of tickets to purchase and presses the purchase button
+1. User sets number of tickets to purchase and presses the purchase button.
 2. New ticket entry added with the user ID and number of tickets to purchase and purchase method of "bank".
 3. Data returned from mutation query is the ticketID, total cost and the number of tickets.
 4. User is presented with the ticket ID and information on the BSB and Account number to send the total cost to as well with the reference ID. The reference ID being the ticket ID.
@@ -35,7 +35,7 @@ A UML sequence diagram is probably better but ¯\\\_(ツ)\_/¯
 
 ## Stripe
 
-1. User presses the purchase button
+1. User presses the purchase button.
 2. User is redirected to `/api/checkout_ticket?account=XXXXXXXX`.
    - `account` contains the user Keystone ID.
 3. Stripe checkout session is created.
